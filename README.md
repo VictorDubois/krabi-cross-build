@@ -28,3 +28,11 @@ Output goes to `build_aarch64/`, `install_aarch64/`, `log_aarch64/` (the native 
 Differences with `krabuild`: no `--symlink-install` (symlinks would point to the PC), `--merge-install`
 (layout of the Pi's install), Release build, tests off, `slam_gmapping` skipped (not on the Pi).
 After editing `toolchain-aarch64.cmake`: `krabi_cross.sh image && krabi_cross.sh clean`.
+
+# How to setup
+
+- Clone to the root of your Krabi workspace (along with src, install and build folders)
+- `krabi_cross.sh sysroot`
+- `krabi_cross.sh image` (steps 2 and 3 might be the other way around)
+- `krabi_cross.sh build`
+- `krabi_cross.sh upload`
